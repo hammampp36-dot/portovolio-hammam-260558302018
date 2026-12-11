@@ -78,8 +78,8 @@ Project ini tidak memerlukan instalasi dependensi backend atau proses build (*ze
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/hammampp36-dot/portovolio.git
-cd portovolio
+git clone https://github.com/hammampp36-dot/portovolio-hammam-260558302018.git
+cd portovolio-hammam-260558302018
 ```
 
 ### 2. Jalankan Menggunakan Local Server (Direkomendasikan)
